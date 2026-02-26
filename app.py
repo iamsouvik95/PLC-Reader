@@ -46,7 +46,7 @@ if image_file is not None:
         if not api_key:
             st.error("⚠️ Please enter your Gemini API Key in the sidebar or configure it in secrets.")
         else:
-            with st.spinner("Extracting data with Gemini... This might take a few seconds."):
+            with st.spinner("Extracting data... This might take a few seconds."):
                 try:
                     # Initialize the client with the provided key
                     client = genai.Client(api_key=api_key)
@@ -85,3 +85,4 @@ if image_file is not None:
                 except Exception as e:
 
                     st.error(f"An error occurred: {e}")
+
