@@ -6,9 +6,9 @@ import re
 from google import genai
 
 # Configure the Streamlit page
-st.set_page_config(page_title="Dashboard Table Extractor", layout="wide")
-st.title("📊 Dashboard Table Extractor")
-st.write("Upload an image or take a picture containing tables, and Gemini will extract them into Pandas DataFrames.")
+st.set_page_config(page_title="PLC Reader", layout="wide")
+st.title("📊 PLC Extractor")
+st.write("Upload an image or take a picture containing tables, and It will extract them into DataFrames.")
 
 # Sidebar for API Key
 st.sidebar.header("Configuration")
@@ -83,4 +83,5 @@ if image_file is not None:
                             st.dataframe(df, use_container_width=True) 
 
                 except Exception as e:
+
                     st.error(f"An error occurred: {e}")
